@@ -17,8 +17,8 @@ Currently diving deep into **AI** for improving developer experience and product
 
 ## 🧠 Where My ADHD Has Taken Me
 - **Blog Writing** - I LOVE technology as a whole, so much so that I research and write about anything and everything tech in my free time
-- **Game Development** - Learning UE5 and C++ for 3D game development
-- **3D Modeling** - From Creo Parametric to Blender
+- **Game Development** - Learning UE5 and C++ for 3D game development and Godot with C# for 2D game development
+- **3D Modeling** - From Creo Parametric to Blender to SolidCraft
 - **Additive Manufacturing** - 3D Printing via filament extrusion
 
 ## 🛠️ Featured Projects
